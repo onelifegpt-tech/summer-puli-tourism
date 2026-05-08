@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>夏日微風・饗食樂｜115年度大埔里地區觀光推展活動</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Noto+Serif+TC:wght@200..900&family=Noto+Sans+TC:wght@100..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #F0E6D2;
+    --cream-deep: #E5D7B6;
+    --paper: #FBF6EC;
+    --paper-warm: #F7EFDD;
+    --ink: #1F2A1E;
+    --moss: #354A30;
+    --moss-light: #5A7050;
+    --terracotta: #B85735;
+    --clay: #D88A5F;
+    --gold: #C99339;
+    --rust: #8B3F1F;
+    --line: rgba(31, 42, 30, 0.15);
+    --line-strong: rgba(31, 42, 30, 0.4);
+  }
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  html { scroll-behavior: smooth; }
+  
+  body {
+    font-family: 'Noto Sans TC', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.7;
+    font-weight: 350;
+    overflow-x: hidden;
+    background-image: 
+      radial-gradient(ellipse at 15% 10%, rgba(184, 87, 53, 0.06), transparent 55%),
+      radial-gradient(ellipse at 90% 90%, rgba(53, 74, 48, 0.07), transparent 55%);
+  }
+  
+  /* Subtle paper grain */
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.5;
+    z-index: 1;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.12 0 0 0 0 0.16 0 0 0 0 0.12 0 0 0 0.18 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+    mix-blend-mode: multiply;
+  }
+  
+  .container { max-width: 1280px; margin: 0 auto; padding: 0 40px; position: relative; z-index: 2; }
+  
+  /* TOPBAR */
+  .topbar {
+    border-bottom: 1px solid var(--line-strong);
+    padding: 14px 0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--moss);
+    position: relative;
+    z-index: 3;
+  }
+  .topbar-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+  .topbar-mark { color: var(--terracotta); font-weight: 500; }
+  .topbar-right { display: flex; gap: 24px; align-items: center; }
+  .topbar-right a { color: var(--moss); text-decoration: none; transition: color .2s; }
+  .topbar-right a:hover { color: var(--terracotta); }
+  
+  /* HERO */
+  .hero { padding: 90px 0 50px; position: relative; }
+  
+  .hero-meta { 
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    color: var(--terracotta);
+    margin-bottom: 36px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    text-transform: uppercase;
+  }
+  .hero-meta::before { content: ''; width: 48px; height: 1px; background: var(--terracotta); display: block; }
+  
+  .hero-title {
+    font-family: 'Noto Serif TC', serif;
+    font-weight: 300;
+    font-size: clamp(82px, 16vw, 240px);
+    line-height: 0.82;
+    color: var(--ink);
+    letter-spacing: -0.04em;
+    margin-bottom: 28px;
+    position: relative;
+  }
+  .hero-title .accent {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--terracotta);
+    font-size: 0.6em;
+    vertical-align: 0.5em;
+    margin-left: 0.1em;
+  }
+  
+  .hero-subtitle {
+    font-family: 'Noto Serif TC', serif;
+    font-weight: 300;
+    font-size: clamp(18px, 2.2vw, 28px);
+    color: var(--moss);
+    margin-bottom: 56px;
+    max-width: 760px;
+    line-height: 1.5;
+  }
+  .hero-subtitle em {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--terracotta);
+    font-weight: 400;
+  }
+  
+  /* HERO LAYOUT */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 80px;
+    align-items: end;
+    margin-bottom: 50px;
+  }
+  .hero-svg {
+    width: 100%;
+    aspect-ratio: 1/1;
+    opacity: 0.85;
+  }
+  
+  .hero-dates {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 0;
+    border-top: 2px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+    padding: 36px 0 32px;
+    margin-bottom: 20px;
+  }
+  .date-block { 
+    padding: 0 28px; 
+    border-right: 1px solid var(--line);
+    position: relative;
+  }
+  .date-block:first-child { padding-left: 0; }
+  .date-block:last-child { border-right: none; }
+  .date-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--moss-light);
+    margin-bottom: 12px;
+  }
+  .date-value {
+    font-family: 'Fraunces', serif;
+    font-size: 44px;
+    font-weight: 300;
+    line-height: 1;
+    color: var(--ink);
+    margin-bottom: 8px;
+    letter-spacing: -0.02em;
+  }
+  .date-value .small { font-size: 0.55em; color: var(--moss-light); margin-left: 4px; }
+  .date-detail { font-size: 13.5px; color: var(--moss); line-height: 1.5; }
+  .date-pill {
+    display: inline-block;
+    margin-top: 12px;
+    background: var(--terracotta);
+    color: var(--paper);
+    padding: 5px 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.15em;
+    font-weight: 500;
+  }
+  .date-pill.muted { background: transparent; color: var(--moss); border: 1px solid var(--line-strong); }
+  
+  /* STATS BAND */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    background: var(--paper-warm);
+    border: 1px solid var(--line-strong);
+    margin: 60px 0 0;
+  }
+  .stat {
+    padding: 28px 24px;
+    border-right: 1px solid var(--line);
+    text-align: left;
+    position: relative;
+  }
+  .stat:last-child { border-right: none; }
+  .stat-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    color: var(--terracotta);
+    margin-bottom: 8px;
+  }
+  .stat-label {
+    font-family: 'Noto Sans TC', sans-serif;
+    font-size: 13px;
+    color: var(--moss);
+    margin-bottom: 12px;
+    letter-spacing: 0.05em;
+  }
+  .stat-value {
+    font-family: 'Fraunces', serif;
+    font-size: 52px;
+    line-height: 0.9;
+    font-weight: 300;
+    color: var(--ink);
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .stat-unit {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 14px;
+    color: var(--moss-light);
+    font-weight: 400;
+  }
+  
+  /* SECTION */
+  .section { padding: 110px 0 50px; position: relative; }
+  
+  .section-header { 
+    display: grid; 
+    grid-template-columns: 130px 1fr; 
+    gap: 30px; 
+    align-items: start; 
+    margin-bottom: 60px; 
+    padding-bottom: 36px; 
+    border-bottom: 2px solid var(--ink); 
+  }
+  .section-num {
+    font-family: 'Fraunces', serif;
+    font-size: 90px;
+    line-height: 0.8;
+    font-weight: 300;
+    color: var(--terracotta);
+    font-style: italic;
+    letter-spacing: -0.04em;
+  }
+  .section-titles { padding-top: 12px; }
+  .section-kicker {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--moss-light);
+    margin-bottom: 12px;
+  }
+  .section-title {
+    font-family: 'Noto Serif TC', serif;
+    font-size: clamp(38px, 5.5vw, 72px);
+    line-height: 0.95;
+    font-weight: 400;
+    margin-bottom: 12px;
+    letter-spacing: -0.02em;
+  }
+  .section-title em {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--terracotta);
+    font-weight: 400;
+  }
+  .section-desc {
+    font-size: 15px;
+    color: var(--moss);
+    max-width: 620px;
+    margin-top: 18px;
+    line-height: 1.7;
+  }
+  
+  /* GROUP */
+  .group { margin-bottom: 70px; }
+  .group-header {
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+    margin-bottom: 26px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line-strong);
+    flex-wrap: wrap;
+  }
+  .group-mark {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 30px;
+    color: var(--terracotta);
+    line-height: 1;
+  }
+  .group-title {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 24px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+  .group-meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--moss-light);
+    margin-left: auto;
+    letter-spacing: 0.15em;
+  }
+  
+  /* CARDS */
+  .cards { 
+    display: grid; 
+    gap: 1px; 
+    background: var(--line-strong); 
+    border: 1px solid var(--line-strong); 
+  }
+  .cards-3 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .cards-2 { grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); }
+  
+  .card {
+    background: var(--paper);
+    padding: 26px 24px 24px;
+    transition: background 0.3s;
+    position: relative;
+    min-height: 130px;
+    display: flex;
+    flex-direction: column;
+  }
+  .card:hover { background: var(--paper-warm); }
+  .card-num {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--moss-light);
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+  }
+  .card-name {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--ink);
+    letter-spacing: 0.01em;
+    line-height: 1.4;
+  }
+  .card-detail {
+    font-size: 13.5px;
+    color: var(--moss);
+    line-height: 1.65;
+    flex: 1;
+  }
+  .card-status {
+    align-self: flex-start;
+    margin-top: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9.5px;
+    letter-spacing: 0.18em;
+    padding: 3px 9px;
+    border: 1px solid;
+    text-transform: uppercase;
+  }
+  .status-pending { color: var(--rust); border-color: var(--rust); background: rgba(184, 87, 53, 0.06); }
+  .status-confirmed { color: var(--moss); border-color: var(--moss); background: rgba(53, 74, 48, 0.05); }
+  
+  /* PRIZES */
+  .prizes {
+    border-top: 2px solid var(--ink);
+  }
+  .prize-row {
+    display: grid;
+    grid-template-columns: 70px 1.4fr 2fr 100px;
+    gap: 36px;
+    padding: 28px 8px;
+    border-bottom: 1px solid var(--line);
+    align-items: baseline;
+    transition: background 0.3s;
+  }
+  .prize-row:hover { background: rgba(255,255,255,0.5); }
+  .prize-num {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 32px;
+    color: var(--terracotta);
+    font-weight: 300;
+    line-height: 1;
+  }
+  .prize-name {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+  .prize-detail { 
+    font-size: 14.5px; 
+    color: var(--moss); 
+    line-height: 1.65;
+  }
+  .prize-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    color: var(--moss-light);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-align: right;
+  }
+  
+  /* DOTS */
+  .dots-wrap {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    gap: 60px;
+    align-items: start;
+  }
+  .dots-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+  }
+  .dot-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    padding: 22px 18px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    transition: all 0.3s;
+    position: relative;
+  }
+  .dot-card:hover {
+    border-color: var(--terracotta);
+    background: var(--paper-warm);
+    transform: translateY(-2px);
+  }
+  .dot-marker {
+    width: 38px; height: 38px;
+    border: 1.5px solid var(--terracotta);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 16px;
+    color: var(--terracotta);
+    flex-shrink: 0;
+    background: var(--paper-warm);
+  }
+  .dot-name {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 15.5px;
+    font-weight: 500;
+    line-height: 1.35;
+  }
+  .dot-name small {
+    display: block;
+    font-family: 'Noto Sans TC', sans-serif;
+    font-size: 11.5px;
+    color: var(--moss-light);
+    margin-top: 3px;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+  }
+  
+  .dots-aside {
+    background: var(--moss);
+    color: var(--cream);
+    padding: 32px 28px;
+  }
+  .dots-aside-kicker {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    color: var(--clay);
+    margin-bottom: 14px;
+    text-transform: uppercase;
+  }
+  .dots-aside-num {
+    font-family: 'Fraunces', serif;
+    font-size: 86px;
+    line-height: 0.85;
+    font-weight: 300;
+    color: var(--paper);
+    margin-bottom: 8px;
+    font-style: italic;
+  }
+  .dots-aside-num small { font-size: 30px; color: var(--clay); margin-left: 6px; }
+  .dots-aside-text {
+    font-size: 13.5px;
+    color: rgba(242, 234, 220, 0.85);
+    line-height: 1.65;
+    margin-top: 16px;
+  }
+  .dots-aside-progress {
+    margin-top: 24px;
+    height: 4px;
+    background: rgba(242, 234, 220, 0.18);
+    overflow: hidden;
+  }
+  .dots-aside-bar {
+    height: 100%;
+    background: var(--clay);
+    width: 80%;
+  }
+  
+  /* CALLOUT */
+  .callout {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 64px 56px;
+    margin: 100px 0 60px;
+    position: relative;
+    overflow: hidden;
+  }
+  .callout::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(184,87,53,0.18), transparent 70%);
+  }
+  .callout-grid {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 60px;
+    position: relative;
+    z-index: 2;
+  }
+  .callout-kicker {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    color: var(--clay);
+    margin-bottom: 16px;
+    text-transform: uppercase;
+  }
+  .callout-title {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 40px;
+    font-weight: 400;
+    color: var(--paper);
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+  }
+  .callout-title em {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--clay);
+    font-weight: 400;
+  }
+  .callout-list { list-style: none; display: grid; gap: 18px; }
+  .callout-list li {
+    padding-left: 32px;
+    position: relative;
+    color: rgba(242, 234, 220, 0.88);
+    font-size: 15px;
+    line-height: 1.7;
+    border-bottom: 1px solid rgba(242,234,220,0.12);
+    padding-bottom: 18px;
+  }
+  .callout-list li:last-child { border-bottom: none; }
+  .callout-list li::before {
+    content: counter(callout-counter, decimal-leading-zero);
+    counter-increment: callout-counter;
+    position: absolute;
+    left: 0; top: 2px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--clay);
+    letter-spacing: 0.1em;
+  }
+  .callout-list { counter-reset: callout-counter; }
+  .callout-list strong { color: var(--paper); font-weight: 600; }
+  
+  /* FOOTER */
+  footer {
+    border-top: 2px solid var(--ink);
+    padding: 60px 0 50px;
+    margin-top: 60px;
+    font-size: 13px;
+    color: var(--moss);
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 60px;
+    align-items: end;
+  }
+  .footer-mark {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 56px;
+    color: var(--terracotta);
+    line-height: 0.9;
+    font-weight: 300;
+  }
+  .footer-section h4 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    color: var(--moss-light);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .footer-section p {
+    font-family: 'Noto Serif TC', serif;
+    font-size: 17px;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .footer-bottom {
+    border-top: 1px solid var(--line);
+    margin-top: 40px;
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.18em;
+    color: var(--moss-light);
+    text-transform: uppercase;
+  }
+  
+  /* Animations */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.9s ease-out, transform 0.9s ease-out;
+  }
+  .reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  /* RESPONSIVE */
+  @media (max-width: 980px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .hero-svg { max-width: 240px; }
+    .hero-dates { grid-template-columns: 1fr; gap: 0; }
+    .date-block { padding: 22px 0; border-right: none; border-bottom: 1px solid var(--line); }
+    .date-block:last-child { border-bottom: none; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .stat:nth-child(2n) { border-right: none; }
+    .stat { border-bottom: 1px solid var(--line); }
+    .dots-wrap { grid-template-columns: 1fr; }
+    .callout-grid { grid-template-columns: 1fr; gap: 32px; }
+    .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+  }
+  
+  @media (max-width: 600px) {
+    .container { padding: 0 22px; }
+    .section { padding: 70px 0 40px; }
+    .section-header { grid-template-columns: 1fr; gap: 16px; padding-bottom: 24px; }
+    .section-num { font-size: 64px; }
+    .prize-row { grid-template-columns: 50px 1fr; gap: 16px; padding: 22px 4px; }
+    .prize-detail { grid-column: 1 / -1; padding-left: 66px; }
+    .prize-tag { display: none; }
+    .stats { grid-template-columns: 1fr; }
+    .stat { border-right: none; border-bottom: 1px solid var(--line); }
+    .stats .stat:last-child { border-bottom: none; }
+    .callout { padding: 48px 28px; }
+    .callout-title { font-size: 30px; }
+    .topbar { font-size: 9.5px; }
+    .topbar-right { gap: 14px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div><span class="topbar-mark">●</span>　南投・大埔里地區觀光協會　／　DAPULI TOURISM ASSOCIATION</div>
+    <div class="topbar-right">
+      <span>EST. 民國 115 年 / 2026</span>
+      <a href="#part-1">記者會</a>
+      <a href="#part-2">獎品</a>
+      <a href="#part-3">摸彩箱</a>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-meta">第 0 1 屆　·　夏日饗食樂　·　ISSUE NO. 2026.06</div>
+
+    <div class="hero-grid">
+      <div>
+        <h1 class="hero-title">夏日微風<span class="accent">饗食樂</span></h1>
+        <p class="hero-subtitle">115年度大埔里地區觀光推展活動 — 山城裡的<em>夏季慢調</em>，集章遊歷、食感記事、好物相伴。</p>
+      </div>
+      <div>
+        <!-- Decorative SVG: stylized lake / mountains / sun -->
+        <svg class="hero-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="diag" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+              <line x1="0" y1="0" x2="0" y2="6" stroke="#354A30" stroke-width="0.6" opacity="0.35"/>
+            </pattern>
+          </defs>
+          <!-- Sun -->
+          <circle cx="140" cy="64" r="32" fill="#B85735" opacity="0.92"/>
+          <circle cx="140" cy="64" r="42" fill="none" stroke="#B85735" stroke-width="0.6" opacity="0.5"/>
+          <circle cx="140" cy="64" r="54" fill="none" stroke="#B85735" stroke-width="0.4" opacity="0.3"/>
+          <!-- Mountains -->
+          <path d="M 0 140 L 50 80 L 90 120 L 130 70 L 175 130 L 200 110 L 200 200 L 0 200 Z" fill="#354A30"/>
+          <path d="M 0 160 L 40 110 L 80 140 L 120 105 L 160 145 L 200 130 L 200 200 L 0 200 Z" fill="#1F2A1E" opacity="0.85"/>
+          <!-- Lake reflection -->
+          <rect x="0" y="172" width="200" height="6" fill="url(#diag)"/>
+          <rect x="0" y="184" width="200" height="3" fill="url(#diag)"/>
+          <!-- Frame -->
+          <rect x="2" y="2" width="196" height="196" fill="none" stroke="#1F2A1E" stroke-width="0.8"/>
+          <text x="10" y="195" font-family="JetBrains Mono" font-size="6" fill="#1F2A1E" letter-spacing="1">DAPULI · 大埔里</text>
+        </svg>
+      </div>
+    </div>
+
+    <!-- DATES -->
+    <div class="hero-dates">
+      <div class="date-block">
+        <div class="date-label">記者會 — Press Conference</div>
+        <div class="date-value">06.05<span class="small">．週五</span></div>
+        <div class="date-detail">115年6月5日（週五）上午<br>全產業集合曝光、媒體採訪與菜色展示</div>
+        <div class="date-pill" id="countdown">距記者會 — 計算中</div>
+      </div>
+      <div class="date-block">
+        <div class="date-label">活動開跑 — Stamp Rally Begins</div>
+        <div class="date-value">06.05</div>
+        <div class="date-detail">集章兌換正式啟動<br>大埔里地區會員產業同步上線</div>
+        <div class="date-pill muted">為期 87 天</div>
+      </div>
+      <div class="date-block">
+        <div class="date-label">活動結束 — Final Day</div>
+        <div class="date-value">08.30</div>
+        <div class="date-detail">115年8月30日（週日）<br>消費滿兩大類即可投件抽好康</div>
+        <div class="date-pill muted">摸彩開獎</div>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-num">— 01</div>
+        <div class="stat-label">記者會 美食宣傳</div>
+        <div class="stat-value">7<span class="stat-unit">家業者</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">— 02</div>
+        <div class="stat-label">DIY 體驗</div>
+        <div class="stat-value">6<span class="stat-unit">場次</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">— 03</div>
+        <div class="stat-label">展桌展示</div>
+        <div class="stat-value">10<span class="stat-unit">攤位 · 額滿</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">— 04</div>
+        <div class="stat-label">獎品贊助</div>
+        <div class="stat-value">14<span class="stat-unit">家</span></div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">— 05</div>
+        <div class="stat-label">摸彩箱地點</div>
+        <div class="stat-value">12<span class="stat-unit">處</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 壹 -->
+<section class="section reveal" id="part-1">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-num">壹.</div>
+      <div class="section-titles">
+        <div class="section-kicker">PART ONE — JUNE 5 · PRESS CONFERENCE</div>
+        <h2 class="section-title">六月五日 <em>記者會</em><br>展示項目</h2>
+        <p class="section-desc">於六月五日上午舉行記者會，集結大埔里地區美食、體驗及產業亮點。下方為目前已報名業者與菜色／體驗內容。</p>
+      </div>
+    </div>
+
+    <!-- 一、美食小吃 -->
+    <div class="group">
+      <div class="group-header">
+        <span class="group-mark">i.</span>
+        <h3 class="group-title">美食小吃展示宣傳</h3>
+        <span class="group-meta">3 道招牌菜 / 主廚到場 — 7 / 7 已報名</span>
+      </div>
+
+      <div class="cards cards-3">
+        <div class="card">
+          <div class="card-num">— 01</div>
+          <div class="card-name">18度C 巧克力工房</div>
+          <div class="card-detail">世界冠軍麵包</div>
+          <span class="card-status status-confirmed">已確認</span>
+        </div>
+        <div class="card">
+          <div class="card-num">— 02</div>
+          <div class="card-name">三樂餐廳</div>
+          <div class="card-detail">三道招牌菜色待提供</div>
+          <span class="card-status status-pending">菜色待補</span>
+        </div>
+        <div class="card">
+          <div class="card-num">— 03</div>
+          <div class="card-name">娜娜泰式料理</div>
+          <div class="card-detail">三道招牌菜色待提供</div>
+          <span class="card-status status-pending">菜色待補</span>
+        </div>
+        <div class="card">
+          <div class="card-num">— 04</div>
+          <div class="card-name">平雲山都</div>
+          <div class="card-detail">猴菇萬壽果<br>養生黃耳汽鍋盅<br>紅麴蘿蔓蔬鬆</div>
+          <span class="card-status status-confirmed">已確認</span>
+        </div>
+        <div class="card">
+          <div class="card-num">— 05</div>
+          <div class="card-name">木沐悠嵐</div>
+          <div class="card-detail">百香蜜燒琵琶骨<br>金光閃閃那隻雞<br>紅咖哩活波搭法式麵包<br>原汁婆蔘爆花膠</div>
+          <span class="card-status status-confirmed">已確認 · 4 道</span>
+        </div>
+        <div class="card">
+          <div class="card-num">— 06</div>
+          <div class="card-name">承萬尊爵酒店</div>
+          <div class="card-detail">三道招牌菜色待提供</div>
+          <span class="card-status status-pending">菜色待補</span>
+        </div>
+        <div class="card">
+          <div class="card-num">— 07</div>
+          <div class="card-name">牛耳藝術渡假村</div>
+          <div class="card-detail">「春之饗宴」<br>玫瑰花萃香辣雞<br>野薑花／梅醬花生芽／白玉涼瓜<br>芝麻菜花／刺蔥／紹興酒蛋</div>
+          <span class="card-status status-confirmed">已確認</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 二、DIY 體驗 -->
+    <div class="group">
+      <div class="group-header">
+        <span class="group-mark">ii.</span>
+        <h3 class="group-title">DIY 體驗活動</h3>
+        <span class="group-meta">提供記者採訪 — 6 場次</span>
+      </div>
+
+      <div class="cards cards-3">
+        <div class="card">
+          <div class="card-num">— 01</div>
+          <div class="card-name">豐年農場</div>
+          <div class="card-detail">菇精靈彩繪 DIY<br>菇菇微型生態瓶 DIY</div>
+          <span class="card-status status-confirmed">已確認</span>
+        </div>
+        <div class="card">
+          <div class="card-num">— 02</div>
+          <div class="card-name">台一休閒農場</div>
+          <div class="card-detail">體驗內容待提供</div>
+          <span class="card-status status-pending">內容待補</span>
+        </div>
+        <div class="card">
+          <div class="card-num">— 03</div>
+          <div class="card-name">點茶體驗</div>
+          <div class="card-detail">主辦業者待確認</div>
+          <span class="card-status status-pending">業者待補</span>
+        </div>
+        <div class="card">
+          <div class="card-num">— 04</div>
+          <div class="card-name">船山塾民宿</div>
+          <div class="card-detail">咖啡烘豆體驗</div>
+          <span class="card-status status-confirmed">已確認</span>
+        </div>
+        <div class="card">
+          <div class="card-num">— 05</div>
+          <div class="card-name">宏基蜂蜜</div>
+          <div class="card-detail">蜂蠟 DIY</div>
+          <span class="card-status status-confirmed">已確認</span>
+        </div>
+        <div class="card">
+          <div class="card-num">— 06</div>
+          <div class="card-name">東益成商號</div>
+          <div class="card-detail">古早童玩體驗<br>挑擔體驗</div>
+          <span class="card-status status-confirmed">已確認</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 三、展桌展示 -->
+    <div class="group">
+      <div class="group-header">
+        <span class="group-mark">iii.</span>
+        <h3 class="group-title">展桌展示（旅宿及產業產品介紹）</h3>
+        <span class="group-meta">10 / 10 攤位 — 已額滿</span>
+      </div>
+
+      <div class="cards cards-3">
+        <div class="card"><div class="card-num">— 01</div><div class="card-name">18度C 巧克力工房</div></div>
+        <div class="card"><div class="card-num">— 02</div><div class="card-name">豐年農場</div></div>
+        <div class="card"><div class="card-num">— 03</div><div class="card-name">魚光窯烤麵包</div></div>
+        <div class="card"><div class="card-num">— 04</div><div class="card-name">虎嘯山嵐</div></div>
+        <div class="card"><div class="card-num">— 05</div><div class="card-name">台一休閒農場</div></div>
+        <div class="card"><div class="card-num">— 06</div><div class="card-name">桃源農場</div></div>
+        <div class="card"><div class="card-num">— 07</div><div class="card-name">宏基蜂蜜</div></div>
+        <div class="card"><div class="card-num">— 08</div><div class="card-name">嶸輝山產行</div></div>
+        <div class="card"><div class="card-num">— 09</div><div class="card-name">木沐悠嵐溫泉會館 ／ 天水蓮飯店</div></div>
+        <div class="card"><div class="card-num">— 10</div><div class="card-name">東益成商號</div></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SECTION 貳 -->
+<section class="section reveal" id="part-2">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-num">貳.</div>
+      <div class="section-titles">
+        <div class="section-kicker">PART TWO — STAMP RALLY · GIVEAWAYS</div>
+        <h2 class="section-title">集章 <em>抽好康</em><br>贊助項目清單</h2>
+        <p class="section-desc">活動期間（6/5–8/30）於大埔里地區會員產業（飯店民宿、美食小吃、體驗及伴手禮）至少兩大類之 2 種產業消費，蓋章後即可投件抽獎。</p>
+      </div>
+    </div>
+
+    <div class="prizes">
+      <div class="prize-row">
+        <div class="prize-num">01</div>
+        <div class="prize-name">18度 C 巧克力工房</div>
+        <div class="prize-detail">記者會背板 ／ 媒體伴手禮</div>
+        <div class="prize-tag">主要贊助</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">02</div>
+        <div class="prize-name">豐年農場</div>
+        <div class="prize-detail">B 套裝行程（菇菇 PIZZA DIY＋採菇＋太空包）× 10 組<br>C 套裝行程（菇精靈彩繪 DIY＋採菇＋太空包）× 10 組</div>
+        <div class="prize-tag">體驗 × 20 組</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">03</div>
+        <div class="prize-name">暨大行旅</div>
+        <div class="prize-detail">住宿券 10 張</div>
+        <div class="prize-tag">住宿</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">04</div>
+        <div class="prize-name">承萬尊爵渡假酒店</div>
+        <div class="prize-detail">住宿券 15 張</div>
+        <div class="prize-tag">住宿</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">05</div>
+        <div class="prize-name">七里山瑭民宿</div>
+        <div class="prize-detail">平日雙人住宿券 3 張</div>
+        <div class="prize-tag">住宿</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">06</div>
+        <div class="prize-name">冠月精品旅館</div>
+        <div class="prize-detail">住宿券 1 張</div>
+        <div class="prize-tag">住宿</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">07</div>
+        <div class="prize-name">魚人立漿</div>
+        <div class="prize-detail">體驗券 3 張（2人一板，價值 NT$2,980 / 張）</div>
+        <div class="prize-tag">體驗</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">08</div>
+        <div class="prize-name">木沐悠嵐</div>
+        <div class="prize-detail">天水蓮飯店住宿券 ／ 木沐悠嵐溫泉會館住宿券 ／ 下午茶券</div>
+        <div class="prize-tag">住宿 + 餐飲</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">09</div>
+        <div class="prize-name">桃源農場</div>
+        <div class="prize-detail">乾香菇</div>
+        <div class="prize-tag">伴手禮</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">10</div>
+        <div class="prize-name">宏基蜂蜜</div>
+        <div class="prize-detail">蜂蜜杏仁禮盒 10 盒</div>
+        <div class="prize-tag">伴手禮</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">11</div>
+        <div class="prize-name">台一生態休閒農場</div>
+        <div class="prize-detail">花泉卉館住宿券 2 張</div>
+        <div class="prize-tag">住宿</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">12</div>
+        <div class="prize-name">能高俱樂部民宿</div>
+        <div class="prize-detail">住宿券 2 張</div>
+        <div class="prize-tag">住宿</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">13</div>
+        <div class="prize-name">平雲山都飯店</div>
+        <div class="prize-detail">用餐券 10 張</div>
+        <div class="prize-tag">餐飲</div>
+      </div>
+      <div class="prize-row">
+        <div class="prize-num">14</div>
+        <div class="prize-name">嶸輝山產行</div>
+        <div class="prize-detail">素香菇 + 香菇餅 一組 × 10 份</div>
+        <div class="prize-tag">伴手禮</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 參 -->
+<section class="section reveal" id="part-3">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-num">參.</div>
+      <div class="section-titles">
+        <div class="section-kicker">PART THREE — DRAW BOX LOCATIONS</div>
+        <h2 class="section-title">摸彩箱 <em>置放點</em><br>地圖與名單</h2>
+        <p class="section-desc">活動期間於下列各會員店家設置摸彩箱，民眾完成集章後可就近投遞。目標 10–15 處，目前已達 12 處。</p>
+      </div>
+    </div>
+
+    <div class="dots-wrap">
+      <div class="dots-grid">
+        <div class="dot-card">
+          <div class="dot-marker">01</div>
+          <div class="dot-name">18度 C 巧克力<small>埔里</small></div>
+        </div>
+        <div class="dot-card">
+          <div class="dot-marker">02</div>
+          <div class="dot-name">虎嘯山嵐<small>旅宿</small></div>
+        </div>
+        <div class="dot-card">
+          <div class="dot-marker">03</div>
+          <div class="dot-name">承萬尊爵渡假酒店<small>旅宿</small></div>
+        </div>
+        <div class="dot-card">
+          <div class="dot-marker">04</div>
+          <div class="dot-name">豐年農場<small>農場 · 體驗</small></div>
+        </div>
+        <div class="dot-card">
+          <div class="dot-marker">05</div>
+          <div class="dot-name">平雲山都飯店<small>旅宿 · 餐飲</small></div>
+        </div>
+        <div class="dot-card">
+          <div class="dot-marker">06</div>
+          <div class="dot-name">賴爺爺蜜蜂小森林<small>宏基蜂蜜</small></div>
+        </div>
+        <div class="dot-card">
+          <div class="dot-marker">07</div>
+          <div class="dot-name">台一生態休閒農場<small>農場 · 旅宿</small></div>
+        </div>
+        <div class="dot-card">
+          <div class="dot-marker">08</div>
+          <div class="dot-name">船山塾民宿<small>旅宿 · 體驗</small></div>
+        </div>
+        <div class="dot-card">
+          <div class="dot-marker">09</div>
+          <div class="dot-name">木沐悠嵐 ／ 天水蓮飯店<small>旅宿</small></div>
+        </div>
+        <div class="dot-card">
+          <div class="dot-marker">10</div>
+          <div class="dot-name">順騎自然<small>單車租賃</small></div>
+        </div>
+        <div class="dot-card">
+          <div class="dot-marker">11</div>
+          <div class="dot-name">埔里轉運站<small>交通樞紐</small></div>
+        </div>
+        <div class="dot-card">
+          <div class="dot-marker">12</div>
+          <div class="dot-name">魚光窯烤｜埔里店<small>烘焙 · 伴手禮</small></div>
+        </div>
+      </div>
+
+      <aside class="dots-aside">
+        <div class="dots-aside-kicker">PROGRESS — 進度</div>
+        <div class="dots-aside-num">12<small>/15</small></div>
+        <div class="dots-aside-progress"><div class="dots-aside-bar"></div></div>
+        <p class="dots-aside-text">目標放置 10–15 處，目前 12 處。仍歡迎會員店家協助接龍，擴大摸彩觸及範圍。</p>
+      </aside>
+    </div>
+
+  </div>
+</section>
+
+<!-- CALLOUT: 待補事項 -->
+<div class="container">
+  <div class="callout">
+    <div class="callout-grid">
+      <div>
+        <div class="callout-kicker">ACTION ITEMS</div>
+        <h3 class="callout-title">尚需確認 <em>事項</em></h3>
+      </div>
+      <ul class="callout-list">
+        <li><strong>新加入夥伴 — 嶸輝山產行：</strong>已加入展桌展示（壹.三 #8）與好康贊助（貳 #14，素香菇 + 香菇餅一組 × 10 份）。歡迎！</li>
+        <li><strong>記者會菜色待補：</strong>三樂餐廳、娜娜泰式料理、承萬尊爵酒店尚未提供三道招牌菜資訊。</li>
+        <li><strong>點茶體驗主辦：</strong>「點茶體驗」未標註提供業者，需向協會確認負責單位。</li>
+        <li><strong>船山塾住宿券歸屬：</strong>「雙人住宿券 5 張」目前列於參.摸彩箱清單，建議改列至貳.集章好康；請再與朱柏勳業者確認。</li>
+        <li><strong>接龍訊息漏抄提醒：</strong>東益成商號（DIY + 展桌）、魚光窯烤埔里店（摸彩箱 #12）在後續接龍訊息中曾被部分夥伴漏抄，本網頁版已補回，請以此為準。</li>
+        <li><strong>魚光窯烤贊助：</strong>展桌（壹.三）✓ 摸彩箱（參.12）✓ — 集章好康部分尚未列入，建議補上禮盒或商品券作為贊助。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-section">
+        <h4>主辦單位 — Organizer</h4>
+        <p>南投縣大埔里地區<br>觀光產業聯盟協會</p>
+      </div>
+      <div class="footer-section">
+        <h4>聯絡窗口 — Contact</h4>
+        <p>協會接龍報名 · 持續更新中<br>請於 LINE 群組接續報名</p>
+      </div>
+      <div class="footer-mark">D.P.L</div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大埔里地區觀光協會 · ALL RIGHTS RESERVED</span>
+      <span>LAST UPDATED — 2026.05.07 17:30</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Countdown to 6/5
+  function updateCountdown() {
+    const target = new Date('2026-06-05T10:00:00+08:00');
+    const now = new Date();
+    const diff = target - now;
+    const el = document.getElementById('countdown');
+    if (!el) return;
+    if (diff <= 0) {
+      el.textContent = '記者會 — 進行中／已結束';
+      return;
+    }
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    el.textContent = `距記者會 — 倒數 ${days} 天 ${hours} 小時`;
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 60000);
+
+  // Reveal on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('show');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
